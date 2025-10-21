@@ -1,16 +1,49 @@
-## Hi there 👋
+# 👋 Hi, I'm Oleksandr Petrenko  
 
-<!--
-**alex-stark-ai/alex-stark-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Student of *Mathematics for Artificial Intelligence* @ Sapienza University, Rome  
+🚀 Member of **Sapienza Rocket Team** — working on applied mechanics and propulsion  
+⚙️ Passionate about **Mechanical Engineering**, **Robotics**, and **AI-driven design**  
+🚀 Building the future where machines not only move — but also understand.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 Current Focus
+- Designing intelligent mechanical systems  
+- AI control for robotics and automation  
+- Computational mechanics & simulations  
+
+---
+
+### 🧰 Tech & Tools
+**Languages:** Python, C++, MATLAB  
+**AI:** PyTorch, TensorFlow, scikit-learn  
+**CAD & Engineering:** Fusion 360, Inventor, SolidWorks, RoboDK, Autocad  
+**Other:** Git, Linux, Arduino, PLCs  
+
+---
+
+### 🌍 Projects
+- 🧩 **12V DC Motor Design (Fusion 360)** – fully modeled, realistic, and mechanically functional  
+- 🧠 Exploring how to merge **mechanical systems** with **artificial intelligence**  
+- 🛠️ Preparing to build a **custom FPV Drone**, integrating computer vision and control systems  
+
+---
+### 🎯 Vision
+I aim to become a **Hybrid Engineer** — someone who can design machines that not only move,  
+but also *think*, *adapt*, and *collaborate* with humans.  
+
+Combining:
+- 🔹 Engineering precision  
+- 🔹 Mathematical reasoning  
+- 🔹 Artificial intelligence  
+
+to build the future of intelligent systems.  
+
+---
+
+### 📫 Contacts
+[LinkedIn](https://www.linkedin.com/in/oleksandr-petrenko-30122a20b/) • [Email](kameji100@gmail.com)
+
+---
+
+> “Machines that move are powerful. Machines that think are revolutionary.”
